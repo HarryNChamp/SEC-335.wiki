@@ -5,3 +5,5 @@ This is the upgraded script I used:
 This was it's output:
 
 ![image](https://github.com/HarryNChamp/SEC-335/assets/112408779/c5b95a8f-ab45-4f71-a26e-0079b0bb2707)
+
+When using nmap, make note of the ports and port types used.
