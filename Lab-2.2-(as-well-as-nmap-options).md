@@ -1,4 +1,4 @@
-In this lab, we explored a lot of things we can do with NMAP, such as scan a whole network, scan single ports, or scan multiple ports. (all options will be listed below). It was interesting to see how many options could be stacked onto a single NMAP command. We also learned how to remote into another desktop using the command: Xfreerdp (IP ADDRESS) 
+In this lab, we explored a lot of things we can do with NMAP, such as scan a whole network, scan single ports, or scan multiple ports. (all options will be listed below). It was interesting to see how many options could be stacked onto a single NMAP command. We also learned how to remote into another desktop using the command: **Xfreerdp (IP ADDRESS)** . I don't know why, but it didn't occur to me that you could remote desktop into a windows system from Linux, I just didn't really think that would work due to different OS', but I was clearly wrong!
 
 
 
