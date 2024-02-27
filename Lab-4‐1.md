@@ -16,6 +16,8 @@ When it comes to using that file to brute force, we reduced the size of the file
 We can move files using python with the following command:
 `shutil.move('old_directory/test_file.txt', 'new_directory/test_file.txt')`
 
+##  Problem Areas
 
+I think that my major problem here was knowing where commands were located at the directory level. I had a hard time figuring that out, so some extra research could be needed.
 
 
