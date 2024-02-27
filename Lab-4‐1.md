@@ -13,5 +13,8 @@ We generated the password list with this command:
 When it comes to using that file to brute force, we reduced the size of the file with 
 `cat rockyou2.txt | grep -i "samwise" > passwds.txt `
 
+We can move files using python with the following command:
+`shutil.move('old_directory/test_file.txt', 'new_directory/test_file.txt')`
+
 
 
