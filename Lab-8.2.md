@@ -1,6 +1,7 @@
 In this lab we set up numerous connections in both windows and linux. These connections allowed us to demonstrate how scripts and shells function in a controlled environment. We experimented with the concept of reverse shells
 
 What are reverse shells?
+
 A reverse shell, also known as a remote shell or “connect-back shell,” takes advantage of the target system’s vulnerabilities to initiate a shell session and then access the victim’s computer. The goal is to connect to a remote computer and redirect the input and output connections of the target system’s shell so the attacker can access it remotely.
 
 Python script used:
