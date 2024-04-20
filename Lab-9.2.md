@@ -1,0 +1,3 @@
+In this lab we were given minimal information on a network that we were tasked to exploit. I thought it was very fun exercise in showing what I know about the process of hacking a vulnerable site.
+
+I had to do a good bit of research on some commands, and a new one I made use of is searchsploit. Searchsploit essentially allows you to search up a website, distro, or piece of software to see if there is a way of exploiting it that has been documented before, it is a very useful command.
